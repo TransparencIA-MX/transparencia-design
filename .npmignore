@@ -1,0 +1,9 @@
+app
+public
+node_modules
+.next
+.vercel
+next.config.ts
+tsconfig.json
+postcss.config.mjs
+.gitignore

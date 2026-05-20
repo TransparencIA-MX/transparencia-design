@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f4f1ec;
+  --paper-tint: #efebe3;
+  --ink: #0f172a;
+  --ink-soft: #1a202c;
+  --ink-mute: #475569;
+  --ink-faint: #64748b;
+  --ink-ghost: #94a3b8;
+  --rule: #cbd5e1;
+  --cobalt: #0f3bd6;
+  --cobalt-soft: #3b82f6;
+  --cobalt-haze: #dbe4f7;
+  --terracotta: #e07a3c;
+  --paper-canvas: #0f172a;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-tint: var(--paper-tint);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-mute: var(--ink-mute);
+  --color-ink-faint: var(--ink-faint);
+  --color-ink-ghost: var(--ink-ghost);
+  --color-rule: var(--rule);
+  --color-cobalt: var(--cobalt);
+  --color-cobalt-soft: var(--cobalt-soft);
+  --color-cobalt-haze: var(--cobalt-haze);
+  --color-terracotta: var(--terracotta);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+}
+
+html,
+body {
+  background-color: var(--paper);
+  color: var(--ink-soft);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Architectural grid background */
+.grid-paper {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Plus-mark blink */
+@keyframes blink {
+  0%, 100% { opacity: 0.25; }
+  50%      { opacity: 0.9; }
+}
+
+.anim-blink { animation: blink 4s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-blink { animation: none; }
+}
